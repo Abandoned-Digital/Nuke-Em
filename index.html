@@ -364,7 +364,7 @@
 <div class="view" id="v-manual" role="tabpanel" aria-labelledby="t-manual">
   <header>
     <div class="stamp" aria-hidden="true">Top secret</div>
-    <p class="eyebrow">File no. 0.32.6 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
+    <p class="eyebrow">File no. 0.32.7 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
     <h1>How to Play</h1>
     <p class="lede">Each player rules a continent. You stockpile weapons, spread propaganda and launch at your neighbours, all while the <strong>Doomsday Clock</strong> ticks toward midnight. When it strikes, whoever has the most people left rules over <span class="redact" tabindex="0" title="Declassified on hover">the biggest pile of ash</span>.</p>
     <div class="stats">
@@ -541,40 +541,46 @@
 
       <section id="s-bots">
         <p class="kicker">10</p>
-        <h3>Bot relations</h3>
-        <p><strong>Digital game only, with 3 or more players.</strong> The face on a bot's board shows your relation with it. Every relation starts Neutral. You only see your own relations, and only you see the log lines about them. The faces disappear when two players are left.</p>
+        <h3>Bot moods</h3>
+        <p><strong>Digital game only, with 3 or more players.</strong> The face on a bot's board shows how that bot feels about <em>you</em>. Every bot starts Neutral. You can't choose its mood: what you do changes it. You only see how the bots feel about you, and only you see the log lines about it. The faces disappear when two players are left.</p>
         <ul>
-          <li><strong>Green and smiling: Friendly.</strong> It leaves you alone and may protect you.</li>
+          <li><strong>Green and smiling: Friendly.</strong> It usually leaves you alone and may protect you.</li>
           <li><strong>Grey: Neutral.</strong> It plays as usual.</li>
-          <li><strong>Red and angry: Hostile.</strong> It is more likely to attack you. Only the bot can make a relation Hostile.</li>
+          <li><strong>Yellow with a raised eyebrow: Wary.</strong> It is slightly more likely to attack you.</li>
+          <li><strong>Red and angry: Hostile.</strong> It goes for you more often. <em>In the last 5 minutes, every face is red, but that means something else: see below.</em></li>
         </ul>
-        <h4>Making a friend</h4>
+        <p>When something you do changes how a bot feels, its face jumps if its mood changes. Otherwise, it <strong>nods</strong> (it likes you more) or <strong>shakes its head</strong> (it likes you less). Your log says so too.</p>
+        <h4>What bots like</h4>
         <ul>
-          <li>At the start of your turn, before your first Operation or your action, the faces you can change <strong>pulse</strong>. Click one to switch it between Neutral and Friendly.</li>
-          <li>You can have <strong>one friend</strong>. Choosing another makes the first one Neutral.</li>
-          <li>A friendship is also your promise not to harm that bot. If you end the friendship, a <strong>small green dot</strong> on its face shows that your promise lasts until the start of your next turn.</li>
+          <li><strong>Block an attack on them with <em>Interceptor</em>.</strong> Nothing impresses a bot more. Sending an attack on them elsewhere with <em>False Coordinates</em> comes close.</li>
+          <li><strong>The enemy of my enemy:</strong> attack whoever attacked them last, and remove at least 1 population cube. Strike backs and dead hands don't count, for you or for them.</li>
+          <li>A <strong>Backfire</strong> that gives them population cubes: the more cubes, the better.</li>
+          <li><strong><em>Peace Treaty</em></strong> pleases every bot a little.</li>
+        </ul>
+        <h4>What bots hate</h4>
+        <ul>
+          <li><strong>Attacks</strong>, even blocked ones. Each population cube removed makes it worse, and a destroyed city even more. An attack you send at them with <em>False Coordinates</em> counts as yours.</li>
+          <li><strong>Losing population cubes</strong> to your Propaganda or <em>Sleeper Agent</em>: the more cubes, the worse. Trying and getting none annoys them too.</li>
+          <li><strong><em>Sabotage</em>, <em>Abort Mission</em>, <em>Radar Blackout</em> and <em>Arms Deal</em></strong> played on them, or losing a card to your <em>Spy Network</em>.</li>
+          <li><strong>Betrayal:</strong> harming a Friendly bot wipes out its goodwill and counts double.</li>
+        </ul>
+        <p>Just looking at their cards, Events, <em>Arms Race</em>, <em>Disarmament Talks</em>, defending yourself (<em>Return to Sender</em> too), striking back and your dead hand change nothing. Neither does an attack of yours that someone else sends at them.</p>
+        <h4>Moods fade</h4>
+        <p>Every turn, a bot slowly moves back towards Neutral. Turning Friendly or Hostile lasts a while.</p>
+        <h4>Every level is different</h4>
+        <ul>
+          <li><strong>Easy</strong> forgives quickly, enjoys good deeds more, and doesn't notice who is winning.</li>
+          <li><strong>Normal</strong> takes things as they are, but slowly becomes Wary if you have <strong>4 or more population cubes more than it</strong>. That alone never makes it Hostile.</li>
+          <li><strong>Hard</strong> has a long memory and is hard to please, and its <strong>own interests</strong> change its mood too. It becomes Wary if you have 2 or more population cubes more than it. If you are 4 or more ahead of everyone, it turns Hostile in time, even if it was Friendly. If someone else is ahead of you both, it soon forgets a grudge: you are useful.</li>
         </ul>
         <h4>What a friend does</h4>
         <ul>
-          <li>It doesn't choose you for weapons, Propaganda or hostile Operations, and doesn't send attacks at you with <em>False Coordinates</em>. It may look at your cards with Intel, but not if <em>Spy Network</em> would let it take one. It may still defend itself against you.</li>
-          <li>It may protect you with <em>Interceptor</em> or <em>False Coordinates</em>. Easy does so whenever it can, Normal only against big hits, and Hard only when it helps its own chances.</li>
-          <li>If a bot's only opponents left are its friends, those friendships and promises are paused: it can choose them as targets.</li>
+          <li>While it spares you, it doesn't choose you for weapons, Propaganda or hostile Operations, doesn't send attacks at you with <em>False Coordinates</em>, and doesn't take your cards with <em>Spy Network</em>. Easy and Normal decide at the start of each of their turns, and spare you about <strong>3 times out of 4</strong>. Hard spares you unless you are ahead of it and have more population cubes than any of its other opponents. So you can't fully rely on a friend.</li>
+          <li>It may protect you with <em>Interceptor</em> or <em>False Coordinates</em>, but not against another friend of its own. Easy does so whenever it can, Normal only against big hits, and Hard only when it helps its own chances.</li>
+          <li>If a bot's only opponents left are its friends, it no longer spares or protects them.</li>
         </ul>
-        <h4>When a bot ends it</h4>
-        <ul>
-          <li><strong>Easy</strong> stays your friend unless you betray it.</li>
-          <li><strong>Normal</strong> won't help someone who is beating it. At the start of its turn, it becomes Neutral if you have <strong>2 or more population cubes more than it</strong>. It also becomes Neutral as soon as the Clock reaches 5 minutes to midnight. Your promise ends too, and it won't be your friend again until neither is true.</li>
-          <li><strong>Hard</strong> may turn Hostile at the start of its turn if you become the one to beat.</li>
-        </ul>
-        <h4>Betrayal</h4>
-        <p>Harming a bot while you have a promise to it may make it Hostile. The chance depends on what you do:</p>
-        <ul>
-          <li><strong>Attack it</strong>, even if the attack is blocked, or send another player's attack at it with <em>False Coordinates</em>: Easy 40%, Normal and Hard 100%.</li>
-          <li><strong>Use Propaganda that tries to take its cubes</strong>, play <em>Sabotage</em>, <em>Sleeper Agent</em>, <em>Abort Mission</em>, <em>Radar Blackout</em> or <em>Arms Deal</em> on it, or take its card with <em>Spy Network</em>: Easy 20%, Normal 50%, Hard 70%.</li>
-        </ul>
-        <p>Looking at its cards, Backfires, Events, <em>Disarmament Talks</em>, striking back and your dead hand are never betrayal. Neither is an attack of yours that someone else sends at it.</p>
-        <h4>Calming down</h4>
-        <p>A bot stays Hostile for at least 3 of its own turns. After that, at the start of each of its turns, it may become Neutral: Easy 50%, Normal 25%. Hard calms down when it is behind or you are no longer a big threat. Once it is Neutral, you can become friends again, but after you betray a Hard bot twice, it never accepts again.</p>
+        <h4>The last 5 minutes</h4>
+        <p>When the Clock reaches <strong>5 minutes to midnight</strong> or less, <strong>all bets are off</strong>. Every bot turns red, whatever its level, but they don't all come after you: each bot goes back to its usual way of playing, against everyone. How they felt about you no longer counts. This lasts for the rest of the game, even if a <em>Peace Treaty</em> turns the Clock back above 5.</p>
       </section>
 
 
@@ -662,6 +668,15 @@
           <li><b>South America</b> is new and untested: its numbers (cities, trait) are first guesses.</li>        </ol>
       </article>
     </div>
+  </section>
+  <section>
+    <h2>Reprint for 0.32.7</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Sheet</th><th>Cards</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Propaganda</td><td>32 Atomic Lizard: new text</td></tr>
+      </tbody>
+    </table></div>
   </section>
   <section>
     <h2>Reprint for 0.32.6</h2>
@@ -758,6 +773,16 @@
   <section>
     <h2>Releases</h2>
     <div class="log">
+      <article class="rel">
+        <div><p class="v">0.32.7</p><p class="vt">All bets are off</p></div>
+        <ul>
+          <li><b>Bot moods (digital, 3 or more players):</b> you no longer choose your friends. Every bot now has its own opinion of you, and what you do changes it: Friendly, Neutral, Wary (a new yellow face with a raised eyebrow) or Hostile. Attacks, stolen cubes and hostile Operations make it worse. Protecting a bot, attacking whoever attacked it last, giving it cubes and <i>Peace Treaty</i> make it better. Betraying a friend counts double. Moods fade with time. Friends usually spare you, but not always. Easy bots don't notice who is winning, Normal bots become wary of a player far ahead of them, and Hard bots also follow their own interests. Faces nod, shake their heads or jump when something you do changes how they feel, and can't be clicked any more. All the rules are in the new <b>Bot moods</b> section of the manual. (This replaces Bot relations from 0.32.6.)</li>
+          <li><b>Atomic Lizard</b> also leaves 1 fallout on each of your cities, even one it destroys. (Africa&rsquo;s Open Plains prevents it.)</li>
+          <li><b>Aimed cards (digital):</b> the card, the arrow and the badges appear about twice as fast, and leave faster too. They stay up as long as before.</li>
+          <li><b>The last 5 minutes (digital):</b> once the Clock reaches 5 minutes to midnight, the bots' moods stop counting for the rest of the game, even if the Clock goes back. Every face turns red, but the bots just play as usual, against everyone.</li>
+          <li><b>Screen (digital):</b> when you choose whether to replace an upgrade, the box above the new card disappears as soon as you answer. The End turn button no longer says &ldquo;Your turn is done&rdquo;.</li>
+        </ul>
+      </article>
       <article class="rel">
         <div><p class="v">0.32.6</p><p class="vt">Two targets</p></div>
         <ul>
@@ -1405,7 +1430,7 @@ const PROPAGANDA = [
   {n:"Defector Scandal", t:"backfire", q:4, boxes:[["-2","CUBES"]], tx:DEFECT(2), fl:"Your spokesman, on their TV."},
   {n:"Hot Mic", t:"backfire", q:3, boxes:[["-3","CUBES"]], tx:DEFECT(3), fl:"Is this thing on?"},
   {n:"Alien Abduction", t:"event", q:1, boxes:[["-1","EVERY CITY"]], tx:"Flying saucers beam up 1 population cube from every city worldwide.", fl:"We come in peace. Mostly."},
-  {n:"Atomic Lizard", t:"event", q:1, boxes:[["-1","YOUR CITIES"]], tx:"A giant lizard stomps through your territory: every one of your cities loses 1 population cube.", fl:"It was only looking for its keys."},
+  {n:"Atomic Lizard", t:"event", q:1, boxes:[["-1","YOUR CITIES"]], tx:"A giant lizard stomps through your territory: every one of your cities loses 1 population cube and gets 1 fallout.", fl:"It was only looking for its keys."},
   {n:"Briefcase Swap", t:"event", q:1, boxes:[["1","CARD LEFT"]], tx:"Every player gives 1 random card from their hand to the player on their left.", fl:"Identical luggage, different summit."},
   {n:"Atomic Tourism", t:"event", q:1, boxes:[["+1","PER CITY"]], tx:"Every city with fallout gets 1 population cube from the supply.", fl:"Glowing reviews."},
   {n:"Nuclear Testing", t:"event", q:1, boxes:[["-1","MINUTE"]], tx:"Move the Doomsday Clock 1 minute closer to midnight.", fl:"Just checking it still works."},
