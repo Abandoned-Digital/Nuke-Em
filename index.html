@@ -364,7 +364,7 @@
 <div class="view" id="v-manual" role="tabpanel" aria-labelledby="t-manual">
   <header>
     <div class="stamp" aria-hidden="true">Top secret</div>
-    <p class="eyebrow">File no. 0.32.5 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
+    <p class="eyebrow">File no. 0.32.6 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
     <h1>How to Play</h1>
     <p class="lede">Each player rules a continent. You stockpile weapons, spread propaganda and launch at your neighbours, all while the <strong>Doomsday Clock</strong> ticks toward midnight. When it strikes, whoever has the most people left rules over <span class="redact" tabindex="0" title="Declassified on hover">the biggest pile of ash</span>.</p>
     <div class="stats">
@@ -479,27 +479,29 @@
         <h4>Pass</h4>
         <p>Do nothing this turn. You move your cube to Pass like any other action. But Pass is never locked: with your cube on Pass you may Pass again, and every other action is open. So you can Pass two turns in a row, and after a Pass you choose from all six. Use it when nothing else is worth it, or to get every action back.</p>
         <h4>Shields</h4>
-        <p>There is no Defend action. Shields go <strong>face down in your Shield slot</strong> with Prepare, and wait there until they block. Each guards against one kind of weapon: <em>Missile Defence</em> against missiles (Launchpad), <em>SAM Site</em> against bombers (Runway), <em>Depth Charges</em> against ships and subs (Harbor), and <em>Iron Curtain</em> against any of them. Your Shield slot holds <strong>one</strong> shield (North America: two). <em>Return to Sender</em> and <em>Interceptor</em> work differently: you keep them in your hand and play them when an attack comes. One shield blocks the whole attack, even a MIRV or Carpet Bombing that hits several of your cities. Blocking costs no action.</p>
+        <p>There is no Defend action. Shields go <strong>face down in your Shield slot</strong> with Prepare, and wait there until they block. Each guards against one kind of weapon: <em>Missile Defence</em> against missiles (Launchpad), <em>SAM Site</em> against bombers (Runway), <em>Depth Charges</em> against ships and subs (Harbor), and <em>Iron Curtain</em> against any of them. Your Shield slot holds <strong>one</strong> shield (North America: two). <em>Return to Sender</em> and <em>Interceptor</em> work differently: you keep them in your hand and play them when an attack comes. One shield blocks the whole attack on your continent, even a Carpet Bombing or Naval Barrage that hits several of your cities. Blocking costs no action.</p>
       </section>
 
       <section id="s-attack">
         <p class="kicker">06</p>
         <h3>Attacks</h3>
         <ol class="steps">
-          <li><b>Launch</b>Choose one of your loaded cards and turn it over, choose an opponent's continent and name any city on it that still has population cubes: <em>"Europe, Paris!"</em> The city numbers on the map are only there for quick reference. Anyone else holding <em>False Coordinates</em> may now give it a new destination: any continent (their own too) and city.</li>
+          <li><b>Launch</b>Choose one of your loaded cards and turn it over, choose an opponent's continent and name any city on it that still has population cubes: <em>"Europe, Paris!"</em> The city numbers on the map are only there for quick reference. Anyone else holding <em>False Coordinates</em> may now give it a new destination: any city on any continent.</li>
           <li><b>The target reacts</b>The target sees the weapon and the city, and decides: let it happen, or block it with <strong>one shield</strong>: a shield in their Shield slot that guards against this kind of weapon (turn it face up), or a <em>Return to Sender</em> from their hand. Then any other player may play an <em>Interceptor</em> to block it.</li>
           <li><b>Resolve</b>The weapon hits the city you named. Nobody can change it unless a card says so. If it was blocked, nothing happens. Otherwise remove the weapon's damage in population cubes. Overkill is wasted.</li>
           <li><b>Move the Clock</b>Move it forward by the weapon's Clock value, even if the attack was blocked or hit nothing.</li>
           <li><b>Discard</b>Discard the weapon. If the target has a card in its <em>Harbor</em>, it may now strike straight back at you with it.</li>
           <li><b>Next</b>Choose another loaded card to fire as a separate attack (at the same or another player), or end the attack. What you don't fire stays loaded.</li>
         </ol>
+        <h4>MIRV: two targets</h4>
+        <p>A <em>MIRV</em> may go at two continents: name one city on each when you launch it. It counts as an attack on each of them, resolved one after the other in the order you named them. A shield, <em>Return to Sender</em> or <em>Interceptor</em> only stops the hit on one continent; the other one still lands. The Clock moves once. Then you discard the MIRV, and each of the two may strike back. <em>False Coordinates</em> sends the whole MIRV to one city.</p>
         <h4>Craters</h4>
         <ul>
           <li>A city with no population cubes left is a <strong>crater</strong>: it can never hold population cubes again. No token needed, the empty city box says it all.</li>
           <li><strong>You can't aim at a crater.</strong> Name a city that still has population cubes.</li>
         </ul>
         <h4>Fallout</h4>
-        <p>A <strong>nuke</strong> is any weapon with a Clock value of +1 or more. When a nuke removes population cubes from a city, put one <strong>fallout token</strong> for every population cube it removed on that city's <strong>rightmost empty spots</strong>: an ICBM that removes 5 leaves 5, a Tactical Nuke that removes 3 leaves 3. Those spots can never hold a population cube again. The bigger the bomb, the longer the mess lasts. A MIRV leaves only 1 on every city it removes population cubes from; the Fallout Bomb also puts 2 fallout on every other city of that continent; the Neutron Bomb leaves none. Fallout that doesn't fit on the empty spots is lost.</p>
+        <p>A <strong>nuke</strong> is any weapon with a Clock value of +1 or more. When a nuke removes population cubes from a city, put one <strong>fallout token</strong> for every population cube it removed on that city's <strong>rightmost empty spots</strong>: an ICBM that removes 5 leaves 5, a Tactical Nuke that removes 3 leaves 3. Those spots can never hold a population cube again. The bigger the bomb, the longer the mess lasts. The Fallout Bomb also puts 2 fallout on every other city of that continent; the Neutron Bomb leaves none. Fallout that doesn't fit on the empty spots is lost.</p>
         <p>Every city box is one line of squares: the solid ones hold the starting cubes, the dashed ones at the end start empty (that difference only matters at setup). Population cubes always fill from the left and fallout always fills from the right, so the first hits on a city take away its empty squares, and once they are gone, fallout eats into the squares that hold cubes. A city whose spots are all fallout is gone for good. Conventional weapons (Clock +0) leave no fallout. <em>Reconstruction</em> can remove 1 fallout.</p>
         <h4>Shields</h4>
         <p>Every shield blocks an attack <strong>completely</strong>, and you decide knowing what is coming. You never have to block: let a small hit through and keep your shield for a bigger one. A shield that blocks goes to the discard pile; one that doesn't stays face down in your Shield slot, turn after turn. The <em>SAM Site</em> shoots the bomber down, so it can't turn back. A strike back from a Harbor is a ship attack, so <em>Depth Charges</em> can stop it. See the Build Deck tab. <em>Stealth Bomber</em> and <em>Orbital Bomb</em> can't be blocked by any shield: no Missile Defence, no Interceptor, not even an Iron Curtain. <em>Radar Blackout</em> takes a player's shields down and stops them using any until the next turn of whoever played it; another player's <em>Interceptor</em> can still save them. An attack sent back by <em>Return to Sender</em> can be blocked by a fitting shield in the attacker's Shield slot, but it can't be sent back a second time.</p>
@@ -525,7 +527,7 @@
         <p>The Clock counts minutes to midnight. It only moves when weapons are launched: each one moves it by its <strong>Clock value</strong>. No nukes, no midnight.</p>
         <div class="clock" id="clock" aria-label="Doomsday Clock track from 32 to midnight"></div>
         <p class="clockkey">Normal game, starting positions: <b>35</b> for 5 players &middot; <b>30</b> for 4 &middot; <b>25</b> for 3 &middot; <b>20</b> for 2. Short game: 10 minutes less (<b>25</b> &middot; <b>20</b> &middot; <b>15</b> &middot; <b>10</b>). Red square is midnight.</p>
-        <p>Some Build cards turn the Clock back, such as <em>Peace Treaty</em> (5 minutes). The Clock never goes above its starting position.</p>
+        <p>Some Build cards turn the Clock back, such as <em>Peace Treaty</em> (3 minutes). The Clock never goes above its starting position.</p>
         <p>Conventional weapons have Clock <strong>+0</strong>. A player who is behind wants a long game and fights with them. The leader wants the game over and reaches for nukes.</p>
         <p>A nuke sent back by <em>Return to Sender</em> does not move the Clock again. It's the same bomb.</p>
       </section>
@@ -535,6 +537,44 @@
         <h3>Scoring</h3>
         <p>Count every population cube on your cities, whatever its colour. Most wins.</p>
         <p><strong>Tie:</strong> the player with the most surviving cities (not craters) wins. If still tied, share the victory and the radiation.</p>
+      </section>
+
+      <section id="s-bots">
+        <p class="kicker">10</p>
+        <h3>Bot relations</h3>
+        <p><strong>Digital game only, with 3 or more players.</strong> The face on a bot's board shows your relation with it. Every relation starts Neutral. You only see your own relations, and only you see the log lines about them. The faces disappear when two players are left.</p>
+        <ul>
+          <li><strong>Green and smiling: Friendly.</strong> It leaves you alone and may protect you.</li>
+          <li><strong>Grey: Neutral.</strong> It plays as usual.</li>
+          <li><strong>Red and angry: Hostile.</strong> It is more likely to attack you. Only the bot can make a relation Hostile.</li>
+        </ul>
+        <h4>Making a friend</h4>
+        <ul>
+          <li>At the start of your turn, before your first Operation or your action, the faces you can change <strong>pulse</strong>. Click one to switch it between Neutral and Friendly.</li>
+          <li>You can have <strong>one friend</strong>. Choosing another makes the first one Neutral.</li>
+          <li>A friendship is also your promise not to harm that bot. If you end the friendship, a <strong>small green dot</strong> on its face shows that your promise lasts until the start of your next turn.</li>
+        </ul>
+        <h4>What a friend does</h4>
+        <ul>
+          <li>It doesn't choose you for weapons, Propaganda or hostile Operations, and doesn't send attacks at you with <em>False Coordinates</em>. It may look at your cards with Intel, but not if <em>Spy Network</em> would let it take one. It may still defend itself against you.</li>
+          <li>It may protect you with <em>Interceptor</em> or <em>False Coordinates</em>. Easy does so whenever it can, Normal only against big hits, and Hard only when it helps its own chances.</li>
+          <li>If a bot's only opponents left are its friends, those friendships and promises are paused: it can choose them as targets.</li>
+        </ul>
+        <h4>When a bot ends it</h4>
+        <ul>
+          <li><strong>Easy</strong> stays your friend unless you betray it.</li>
+          <li><strong>Normal</strong> won't help someone who is beating it. At the start of its turn, it becomes Neutral if you have <strong>2 or more population cubes more than it</strong>. It also becomes Neutral as soon as the Clock reaches 5 minutes to midnight. Your promise ends too, and it won't be your friend again until neither is true.</li>
+          <li><strong>Hard</strong> may turn Hostile at the start of its turn if you become the one to beat.</li>
+        </ul>
+        <h4>Betrayal</h4>
+        <p>Harming a bot while you have a promise to it may make it Hostile. The chance depends on what you do:</p>
+        <ul>
+          <li><strong>Attack it</strong>, even if the attack is blocked, or send another player's attack at it with <em>False Coordinates</em>: Easy 40%, Normal and Hard 100%.</li>
+          <li><strong>Use Propaganda that tries to take its cubes</strong>, play <em>Sabotage</em>, <em>Sleeper Agent</em>, <em>Abort Mission</em>, <em>Radar Blackout</em> or <em>Arms Deal</em> on it, or take its card with <em>Spy Network</em>: Easy 20%, Normal 50%, Hard 70%.</li>
+        </ul>
+        <p>Looking at its cards, Backfires, Events, <em>Disarmament Talks</em>, striking back and your dead hand are never betrayal. Neither is an attack of yours that someone else sends at it.</p>
+        <h4>Calming down</h4>
+        <p>A bot stays Hostile for at least 3 of its own turns. After that, at the start of each of its turns, it may become Neutral: Easy 50%, Normal 25%. Hard calms down when it is behind or you are no longer a big threat. Once it is Neutral, you can become friends again, but after you betray a Hard bot twice, it never accepts again.</p>
       </section>
 
 
@@ -624,6 +664,16 @@
     </div>
   </section>
   <section>
+    <h2>Reprint for 0.32.6</h2>
+    <div class="tw"><table>
+      <thead><tr><th>Sheet</th><th>Cards</th></tr></thead>
+      <tbody>
+        <tr><td class="k">Build 1</td><td>5 MIRV: new text and stat box (per city)</td></tr>
+        <tr><td class="k">Build 2</td><td>52 False Coordinates: shorter text</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
     <h2>Reprint for 0.32.5</h2>
     <div class="tw"><table>
       <thead><tr><th>Sheet</th><th>Cards</th></tr></thead>
@@ -708,6 +758,23 @@
   <section>
     <h2>Releases</h2>
     <div class="log">
+      <article class="rel">
+        <div><p class="v">0.32.6</p><p class="vt">Two targets</p></div>
+        <ul>
+          <li><b>MIRV</b> now splits: <i>Choose up to two continents and hit one city on each for 2.</i> (It used to hit every city on one continent, as the Naval Barrage does.) Its fallout follows the normal rule: one for every population cube removed. It counts as an attack on each continent: each defends only itself and may strike back. The Clock moves once. False Coordinates sends the whole MIRV to one city.</li>
+          <li><b>False Coordinates</b> no longer says &ldquo;your own too&rdquo;: any city on any continent already covers it.</li>
+          <li><b>Aimed cards (digital):</b> every card or action used on other players is shown the same way: the card, three moving chevrons, and a badge for each target. A knocked-out player&rsquo;s shots are shown too.</li>
+          <li><b>Continue (digital):</b> when the game only waits for Continue, you can click anywhere on the map.</li>
+          <li><b>Press Bureau (digital):</b> the card you draw is shown as it will resolve, with its news bar, while the round button asks <i>Draw again?</i> with Yes and No. No resolves it straight away. A new upgrade when your slot is full is shown in the middle of the map (<i>Replace upgrade?</i>). Yes is green, No is red, and the question between them is bigger.</li>
+          <li><b>Blocking (digital):</b> the attack stays on screen while you decide, with the cities it hits. If only one card can block, the round button asks <i>Use Interceptor?</i> (or that card&rsquo;s name) with Yes and No; otherwise you click the card you want.</li>
+          <li><b>Cards leaving their slots (digital):</b> Abort Mission sends the loaded weapons from their slots to the hand; Disarmament Talks and Sabotage send cards from their slots to the discard pile.</li>
+          <li><b>Bot relations (digital, 3 or more players):</b> a face on every bot&rsquo;s board shows your relation with it: Friendly, Neutral or Hostile. At the start of your turn you can make one bot your friend. A friendly bot leaves you alone while it has anyone else to go after, and may protect you. A Normal bot ends the friendship when you have 2 or more population cubes more than it, or when the Clock reaches 5 minutes. Break your promise and a bot may turn Hostile; a Hard bot can also turn on you. Only you see your relations. A face you can change pulses. All the rules are in the new <b>Bot relations</b> section of the manual.</li>
+          <li><b>Bots and False Coordinates:</b> never at themselves, and they keep the card when it would change nothing. Easy picks anyone else, Normal the player with the fewest population cubes, and Hard whoever helps its own chances most (behind, it spares the weakest players).</li>
+          <li><b>Two shields (digital):</b> when North America has one shield and room for another, Prepare asks <i>Add a second shield?</i> with the button <i>Keep just one</i> (it said <i>Leave it empty</i>).</li>
+          <li><b>Manual fix:</b> the Doomsday Clock section now says <i>Peace Treaty</i> turns the Clock back 3 minutes, as the card does (it still said 5).</li>
+          <li><b>Discard pile (digital):</b> the list now always includes the card on top of the pile. The <b>Clock</b> is also up to date whenever you have a choice to make (it could lag behind your last attack).</li>
+        </ul>
+      </article>
       <article class="rel">
         <div><p class="v">0.32.5</p><p class="vt">Fewer exceptions</p></div>
         <ul>
@@ -1354,7 +1421,7 @@ const PROPAGANDA = [
 const BUILD = [
   {n:"Tactical Nuke", t:"weapon", s:"lp", q:2, dmg:"3", clk:"+2", tx:"Hits the target city for 3.", fl:"Only 10 kilotons. Practically polite."},
   {n:"ICBM", t:"weapon", s:"lp", q:1, dmg:"5", clk:"+2", tx:"Hits the target city for 5.", fl:"1.2 megatons, delivered to your door."},
-  {n:"MIRV", t:"weapon", s:"lp", q:1, dmg:"2", dl:"EACH CITY", clk:"+2", tx:"Hits every city on the target continent for 2. Leaves 1 fallout on each.", fl:"Why choose?"},
+  {n:"MIRV", t:"weapon", s:"lp", q:1, dmg:"2", dl:"PER CITY", clk:"+2", tx:"Choose up to two continents and hit one city on each for 2.", fl:"Why choose?"},
   {n:"Fallout Bomb", t:"weapon", s:"lp", q:1, dmg:"3", clk:"+2", tx:"Hits the target city for 3. Every other city on that continent gets 2 fallout.", fl:"Shares generously with the neighbours."},
   {n:"Tsar Bomba", t:"weapon", s:"lp", q:1, dmg:"6", clk:"+3", tx:"Hits the target city for 6.", fl:"50 megatons of overcompensation."},
   {n:"Orbital Bomb", t:"weapon", s:"lp", q:1, dmg:"4", clk:"+2", tx:"Hits the target city for 4. Can't be blocked by shields.", fl:"Goes the long way round."},
@@ -1385,7 +1452,7 @@ const BUILD = [
   {n:"Radar Blackout", t:"special", q:1, tx:"Discard the shields in another player's Shield slot and put this card there until your next turn. They can't prepare or play shields until then.", fl:"Static on every screen."},
   {n:"Sleeper Agent", t:"special", q:1, tx:"Take 2 population cubes from the cities of a player who attacked you since your last turn and put them on your cities. You choose the cities.", fl:"Activated by a postcard."},
   {n:"Official Denial", t:"special", q:1, tx:"Play it when another player's Free Concert, Leaflet Drop or Olympic Gold Propaganda card targets you: cancel it.", fl:"That never happened."},
-  {n:"False Coordinates", t:"special", q:1, tx:"When another player launches a weapon, play this to send it to any city on any continent, your own too.", fl:"Off by one digit."},
+  {n:"False Coordinates", t:"special", q:1, tx:"When another player launches a weapon, play this to send it to any city on any continent.", fl:"Off by one digit."},
   {n:"Arms Factory", t:"upgrade", q:1, tx:"When you draw this, place it in your Upgrade slot. Whenever you Build, draw 3 Build cards instead of 2.", fl:"Overtime is mandatory."},
   {n:"Press Bureau", t:"upgrade", q:1, tx:"When you draw this card, place it in your Upgrade slot. Whenever you take the Propaganda action, you may discard the card you draw and draw a replacement. You must use the replacement card.", fl:"Truth, lightly edited."},
   {n:"Supply Depot", t:"upgrade", q:1, tx:"When you draw this, place it in your Upgrade slot. Whenever you Prepare, also draw 1 Build card.", fl:"Everything is accounted for, somewhere."},
