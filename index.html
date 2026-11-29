@@ -364,7 +364,7 @@
 <div class="view" id="v-manual" role="tabpanel" aria-labelledby="t-manual">
   <header>
     <div class="stamp" aria-hidden="true">Top secret</div>
-    <p class="eyebrow">File no. 0.32.7 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
+    <p class="eyebrow">File no. 0.32.8 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
     <h1>How to Play</h1>
     <p class="lede">Each player rules a continent. You stockpile weapons, spread propaganda and launch at your neighbours, all while the <strong>Doomsday Clock</strong> ticks toward midnight. When it strikes, whoever has the most people left rules over <span class="redact" tabindex="0" title="Declassified on hover">the biggest pile of ash</span>.</p>
     <div class="stats">
@@ -773,6 +773,15 @@
   <section>
     <h2>Releases</h2>
     <div class="log">
+      <article class="rel">
+        <div><p class="v">0.32.8</p><p class="vt">On target</p></div>
+        <ul>
+          <li><b>False Coordinates (digital)</b> now asks its question the same way as Interceptor: the attack stays on show, and the round button asks &ldquo;Use False Coordinates?&rdquo; with Yes and No. Yes: the weapon goes back to its slot, and you click the continent to send the attack to (or let it happen after all). No: the attack goes straight on.</li>
+          <li><b>Striking back (digital)</b> asks its question the same way too: the card from your Harbor is shown, aimed at your attacker, and the round button asks &ldquo;Strike back?&rdquo; with Yes and No. After Yes, it isn&rsquo;t shown a second time.</li>
+          <li><b>Continent and city together (digital):</b> as at the table (&ldquo;Europe, Paris!&rdquo;), the attacker now names both before anyone can play False Coordinates. So its question shows the city too, as Interceptor&rsquo;s does. Normal bots use it to protect a friend who would really lose 3 or more population cubes or a city, as they do with Interceptor.</li>
+          <li><b>Which city bots hit (digital):</b> Easy picks any city on the continent. Normal picks the one with the fewest population cubes, or the most for an ICBM or Tsar Bomba. Hard picks the city where its weapon removes the most cubes, and destroys one if that costs it nothing. It counts with Asia&rsquo;s Hardened Megacities. Bots also know which weapon they are firing now: they usually assumed 4 damage when they picked a city.</li>
+        </ul>
+      </article>
       <article class="rel">
         <div><p class="v">0.32.7</p><p class="vt">All bets are off</p></div>
         <ul>
