@@ -364,7 +364,7 @@
 <div class="view" id="v-manual" role="tabpanel" aria-labelledby="t-manual">
   <header>
     <div class="stamp" aria-hidden="true">Top secret</div>
-    <p class="eyebrow">File no. 0.32.9 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
+    <p class="eyebrow">File no. 0.32.10 &middot; Rulebook &middot; 2&ndash;5 players &middot; ~60 minutes &middot; Distribution: players only</p>
     <h1>How to Play</h1>
     <p class="lede">Each player rules a continent. You stockpile weapons, spread propaganda and launch at your neighbours, all while the <strong>Doomsday Clock</strong> ticks toward midnight. When it strikes, whoever has the most people left rules over <span class="redact" tabindex="0" title="Declassified on hover">the biggest pile of ash</span>.</p>
     <div class="stats">
@@ -567,20 +567,16 @@
         <p>Just looking at their cards, Events, <em>Arms Race</em>, <em>Disarmament Talks</em>, defending yourself (<em>Return to Sender</em> too), striking back and your dead hand change nothing. Neither does an attack of yours that someone else sends at them.</p>
         <h4>Moods fade</h4>
         <p>Every turn, a bot slowly moves back towards Neutral. Turning Friendly or Hostile lasts a while.</p>
-        <h4>Every level is different</h4>
-        <ul>
-          <li><strong>Easy</strong> forgives quickly, enjoys good deeds more, and doesn't notice who is winning.</li>
-          <li><strong>Normal</strong> takes things as they are, but slowly becomes Wary if you have <strong>4 or more population cubes more than it</strong>. That alone never makes it Hostile.</li>
-          <li><strong>Hard</strong> has a long memory and is hard to please, and its <strong>own interests</strong> change its mood too. It becomes Wary if you have 2 or more population cubes more than it. If you are 4 or more ahead of everyone, it turns Hostile in time, even if it was Friendly. If someone else is ahead of you both, it soon forgets a grudge: you are useful.</li>
-        </ul>
+        <h4>Bots look after themselves</h4>
+        <p>A bot has a long memory and is hard to please, and its <strong>own interests</strong> change its mood too. It becomes Wary if you have 2 or more population cubes more than it. If you are 4 or more ahead of everyone, it turns Hostile in time, even if it was Friendly. If someone else is ahead of you both, it soon forgets a grudge: you are useful.</p>
         <h4>What a friend does</h4>
         <ul>
-          <li>While it spares you, it doesn't choose you for weapons, Propaganda or hostile Operations, doesn't send attacks at you with <em>False Coordinates</em>, and doesn't take your cards with <em>Spy Network</em>. Easy and Normal decide at the start of each of their turns, and spare you about <strong>3 times out of 4</strong>. Hard spares you unless you are ahead of it and have more population cubes than any of its other opponents. So you can't fully rely on a friend.</li>
-          <li>It may protect you with <em>Interceptor</em> or <em>False Coordinates</em>, but not against another friend of its own. Easy does so whenever it can, Normal only against big hits, and Hard only when it helps its own chances.</li>
+          <li>While it spares you, it doesn't choose you for weapons, Propaganda or hostile Operations, doesn't send attacks at you with <em>False Coordinates</em>, and doesn't take your cards with <em>Spy Network</em>. It spares you unless you are ahead of it and have more population cubes than any of its other opponents. So you can't fully rely on a friend.</li>
+          <li>It may protect you with <em>Interceptor</em> or <em>False Coordinates</em>, but not against another friend of its own, and only when it helps its own chances.</li>
           <li>If a bot's only opponents left are its friends, it no longer spares or protects them.</li>
         </ul>
         <h4>The last 5 minutes</h4>
-        <p>When the Clock reaches <strong>5 minutes to midnight</strong> or less, <strong>all bets are off</strong>. Every bot turns red, whatever its level, but they don't all come after you: each bot goes back to its usual way of playing, against everyone. How they felt about you no longer counts. This lasts for the rest of the game, even if a <em>Peace Treaty</em> turns the Clock back above 5.</p>
+        <p>When the Clock reaches <strong>5 minutes to midnight</strong> or less, <strong>all bets are off</strong>. Every bot turns red, but they don't all come after you: each bot goes back to its usual way of playing, against everyone. How they felt about you no longer counts. This lasts for the rest of the game, even if a <em>Peace Treaty</em> turns the Clock back above 5.</p>
       </section>
 
 
@@ -773,6 +769,24 @@
   <section>
     <h2>Releases</h2>
     <div class="log">
+      <article class="rel">
+        <div><p class="v">0.32.10</p><p class="vt">Better bargains</p></div>
+        <ul>
+          <li><b>No more bot levels (digital):</b> every bot now plays its best (what used to be Hard), so the seat rows have no level box. The bot moods in section 10 describe that one way of playing.</li>
+          <li><b>Smarter bots (digital):</b> in test games, the new bots win about a fifth more often than the old ones did in the same seat. They still only use what any player could know: the open table, the discard pile, their own cards and hands they have looked at.
+            They now weigh every shot by the weapon they are really firing: what it takes, the chance a shield stops it (counting the shields already seen), and what it does to the Clock. They fire the smallest weapon first, to draw out a shield before the big one.
+            They play the Operation that helps most instead of any that would do something, prepare the shield that fits what their rivals have loaded, and choose better which cards to keep, take and give away.
+            They save <i>Peace Treaty</i> for when they are clearly behind, and won&rsquo;t strike midnight while they are losing if they can help it.</li>
+          <li><b>Seats and lobby (digital):</b> every seat now always has its row (five, or four when spectating). A box at the end of each row switches it: seats 1 and 2 are always in, seats 3 to 5 are None or Bot, so there are no more Add a bot and &times; buttons. Empty seats are dimmed. The panels are wider, the room lobby has dividers and only redraws the parts that changed (no more flicker), chat lines are boxes with a thin scrollbar, and the empty room list is on two lines.</li>
+          <li><b>Online for up to five players:</b> every seat but the host's can now be None, Player or Bot, so a room holds up to five people (and bots in the other seats). Join from the Play online list (it shows how many seats are taken) or with the room code; each person picks their own continent and presses Ready, and the host starts once everyone is ready.</li>
+          <li><b>Disconnects (online), simpler:</b> nobody is eliminated for being away any more. After 2 minutes away (it used to be 10 seconds), a bot plays their seat; everyone else sees a countdown. When they come back (Reconnect on Play online, or the room link), they take over again between their own turns.</li>
+          <li><b>Black Market (digital):</b> the log now counts the Black Market itself, so it always says as many cards as are drawn. It used to say &ldquo;trades 0 cards&rdquo; when nothing else was discarded. The card works the same.</li>
+          <li><b>Bots and Black Market (digital):</b> Easy still plays it with any hand. Normal needs at least 3 cards in hand, Black Market included, and at least one other card it wants to trade. Hard also needs at least 3 cards in hand, and trades in every card it doesn&rsquo;t need right now (at least one). It keeps the best weapon for each empty slot, any weapon with 5 or more damage, a shield for an empty Shield slot, and Interceptor and Return to Sender. If it expects to Build or use Intel (with room in its hand) or Attack, it waits until afterwards; otherwise it plays Black Market first, so its action can use the new cards.</li>
+          <li><b>Menu (digital):</b> the text under Field Manual and Credits and the seed number are gone. The controls now also list <i>hold right-click</i>, which hides everything shown over the map until you let go.</li>
+          <li><b>Credits (digital):</b> one line per composer instead of every track, with the attribution they ask for, and the sections in a new order: Code, Music, Sound effects, Fonts, Art, Tools.</li>
+          <li><b>Six new music tracks (digital)</b> by Darren Curtis: Destroyed Sector, Drifting Through Space, Eternal Sleep, Justify the Lie, Unfamiliar Stars and We Rule the Sky, levelled to match the others.</li>
+        </ul>
+      </article>
       <article class="rel">
         <div><p class="v">0.32.9</p><p class="vt">No peeking</p></div>
         <ul>
